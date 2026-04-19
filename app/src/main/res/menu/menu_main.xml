@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_search"
+        android:icon="@android:drawable/ic_menu_search"
+        android:title="Tìm kiếm"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_stats"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Thống kê"
+        app:showAsAction="ifRoom"/>
+
+    <item
+        android:id="@+id/action_filter"
+        android:title="Lọc theo ngày"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_budget"
+        android:title="Ngân sách tháng"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_export"
+        android:title="Xuất báo cáo CSV"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_backup"
+        android:title="Sao lưu dữ liệu"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_restore"
+        android:title="Khôi phục dữ liệu"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_reminder"
+        android:title="Cài đặt nhắc nhở"
+        app:showAsAction="never"/>
+
+    <item
+        android:id="@+id/action_logout"
+        android:title="Đăng xuất"
+        app:showAsAction="never"/>
+</menu>

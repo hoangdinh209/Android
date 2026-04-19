@@ -1,0 +1,5 @@
+// Top-level build file
+// Sử dụng phiên bản AGP đã được khai báo trong gradle/libs.versions.toml (do Android Studio chọn)
+plugins {
+    alias(libs.plugins.android.application) apply false
+}
